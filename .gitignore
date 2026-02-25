@@ -1,0 +1,46 @@
+# Keep the repository focused on code + model artifacts only.
+# Ignore everything by default, then allowlist scripts and model files.
+*
+
+# Always keep gitignore itself.
+!.gitignore
+
+# Keep directories traversable for allowlisted files.
+!*/
+
+# Scripts/code
+!*.py
+!*.ipynb
+!*.sh
+!*.bat
+!*.ps1
+
+# Model artifacts
+!*.pth
+!*.pt
+!*.onnx
+!*.h5
+!*.keras
+
+# Useful project docs/configs
+!README.md
+!*.md
+
+# Explicitly ignore env/secrets even if names match allowed extensions above.
+.env
+.env.*
+*.env
+.venv/
+venv/
+env/
+ENV/
+
+# Editor/OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large local dataset directories in this repo
+Offroad_Segmentation_testImages/
+Offroad_Segmentation_Training_Dataset/
